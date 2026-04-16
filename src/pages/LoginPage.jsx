@@ -58,8 +58,8 @@ export default function LoginPage() {
         <Card.Body className="p-5 p-md-5">
           {/* Logo / Title */}
           <div className="text-center mb-5">
-            <h2 className="fw-bold text-primary mb-1">Inventory Managment</h2>
-            <p className="text-muted">Sign in to manage your stock</p>
+            <h2 className="fw-bold text-primary mb-1">INNENTORY MANAGMENT SYSTEM</h2>
+            <p className="text-muted"></p>
           </div>
 
           {/* Error Message */}
@@ -79,7 +79,7 @@ export default function LoginPage() {
                 </InputGroup.Text>
                 <Form.Control
                   type="email"
-                  placeholder="name@example.com"
+                  placeholder=""
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
@@ -129,7 +129,7 @@ export default function LoginPage() {
             >
               {loading ? (
                 <>
-                  <span className="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                  <span className="spinner-border spinner-border-sm sm-2" role="status" aria-hidden="true"></span>
                   Signing In...
                 </>
               ) : (
@@ -145,7 +145,7 @@ export default function LoginPage() {
             <p className="text-muted small">
               Don't have an account?{' '}
               <a href="#" className="text-primary fw-medium text-decoration-none">
-                Sign up
+                 ###
               </a>
             </p>
           </div>
